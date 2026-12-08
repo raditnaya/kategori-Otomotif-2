@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lokasi &amp; Cabang — AutoServis</title>
+    <meta name="description" content="Temukan cabang AutoServis dan bengkel mitra terdekat. Cari berdasarkan kota atau fasilitas seperti ruang tunggu AC dan pit express." />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand" aria-label="AutoServis — Beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.7 4.3a5 5 0 0 0-6.9 6.3l-8 8a2.1 2.1 0 0 0 3 3l8-8a5 5 0 0 0 6.3-6.9l-3 3-2.6-.4-.4-2.6z" />
+            </svg>
+          </span>
+          <span class="brand-text">Auto<span>Servis</span></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+          <a href="index.html" class="nav-link">Beranda</a>
+          <a href="layanan.html" class="nav-link">Layanan &amp; Paket</a>
+          <a href="booking.html" class="nav-link">Booking Online</a>
+          <a href="lokasi.html" class="nav-link active">Lokasi &amp; Cabang</a>
+          <a href="kontak.html" class="nav-link">Bantuan &amp; Kontak</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="kontak.html#darurat" class="btn btn-emergency">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="emergency-text">Layanan Darurat 24/7</span>
+          </a>
+          <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a><span>/</span><span>Lokasi &amp; Cabang</span></nav>
+          <h1>Jaringan Cabang &amp; Bengkel Mitra</h1>
+          <p>Lebih dari 48 cabang dan bengkel mitra AutoServis tersebar di kota-kota besar Indonesia. Temukan lokasi dengan fasilitas yang Anda butuhkan.</p>
+        </div>
+      </section>
+
+      <section class="section section--gray">
+        <div class="container">
+          <div class="search-bar">
+            <label class="visually-hidden" for="branchSearch">Cari cabang berdasarkan kota atau wilayah</label>
+            <input type="search" id="branchSearch" placeholder="Cari kota, wilayah, atau nama cabang… Contoh: Bandung" />
+          </div>
+
+          <div class="chip-filter" role="group" aria-label="Filter fasilitas">
+            <button class="chip" type="button" data-facility="ac">Ruang Tunggu AC</button>
+            <button class="chip" type="button" data-facility="express">Pit Express</button>
+            <button class="chip" type="button" data-facility="home">Home Service</button>
+            <button class="chip" type="button" data-facility="towing">Layanan Towing</button>
+            <button class="chip" type="button" data-facility="spooring">Spooring &amp; Balancing</button>
+          </div>
+
+          <div class="grid-3" id="branchGrid">
+            <article class="branch-card" data-open="08:00" data-close="20:00" data-search="autoservis jakarta selatan kebayoran jakarta dki jakarta selatan" data-facilities="ac,express,home,spooring">
+              <div class="branch-top">
+                <h3>AutoServis Jakarta Selatan</h3>
+                <span class="branch-status status-open">Buka</span>
+              </div>
+              <div class="branch-meta">
+                <div><span aria-hidden="true">📍</span><span>Jl. Kebayoran Lama Raya No. 88, Jakarta Selatan, DKI Jakarta 12220</span></div>
+                <div><span aria-hidden="true">🕒</span><span>Senin – Sabtu, 08.00 – 20.00 WIB</span></div>
+                <div><span aria-hidden="true">📞</span><span>021-7200-1188</span></div>
+              </div>
+              <div class="branch-facilities">
+                <span class="facility-chip">Ruang Tunggu AC</span>
+                <span class="facility-chip">Pit Express</span>
+                <span class="facility-chip">Home Service</span>
+                <span class="facility-chip">Spooring</span>
+              </div>
+              <div class="branch-actions">
+                <a href="https://maps.google.com/?q=Kebayoran+Lama+Jakarta" target="_blank" rel="noopener" class="btn btn-outline">Petunjuk Arah</a>
+                <a href="booking.html" class="btn btn-primary">Pilih Cabang Ini</a>
+              </div>
+            </article>
+
+            <article class="branch-card" data-open="08:00" data-close="21:00" data-search="autoservis jakarta pusat kemayoran jakarta dki jakarta pusat" data-facilities="ac,express,towing,home">
+              <div class="branch-top">
+                <h3>AutoServis Jakarta Pusat</h3>
+                <span class="branch-status status-open">Buka</span>
+              </div>
+              <div class="branch-meta">
+                <div><span aria-hidden="true">📍</span><span>Jl. Benyamin Sueb No. 12, Kemayoran, Jakarta Pusat 10630</span></div>
+                <div><span aria-hidden="true">🕒</span><span>Senin – Sabtu, 08.00 – 21.00 WIB</span></div>
+                <div><span aria-hidden="true">📞</span><span>021-2265-4400</span></div>
+              </div>
+              <div class="branch-facilities">
+                <span class="facility-chip">Ruang Tunggu AC</span>
+                <span class="facility-chip">Pit Express</span>
+                <span class="facility-chip">Layanan Towing</span>
+                <span class="facility-chip">Home Service</span>
+              </div>
+              <div class="branch-actions">
+                <a href="https://maps.google.com/?q=Kemayoran+Jakarta+Pusat" target="_blank" rel="noopener" class="btn btn-outline">Petunjuk Arah</a>
+                <a href="booking.html" class="btn btn-primary">Pilih Cabang Ini</a>
+              </div>
+            </article>
+
+            <article class="branch-card" data-open="08:00" data-close="19:00" data-search="autoservis bandung buah batu jawa barat bandung" data-facilities="ac,home,spooring">
+              <div class="branch-top">
+                <h3>AutoServis Bandung</h3>
+                <span class="branch-status status-open">Buka</span>
+              </div>
+              <div class="branch-meta">
+                <div><span aria-hidden="true">📍</span><span>Jl. Buah Batu No. 145, Lengkong, Bandung, Jawa Barat 40265</span></div>
+                <div><span aria-hidden="true">🕒</span><span>Senin – Sabtu, 08.00 – 19.00 WIB</span></div>
+                <div><span aria-hidden="true">📞</span><span>022-7301-4455</span></div>
+              </div>
+              <div class="branch-facilities">
+                <span class="facility-chip">Ruang Tunggu AC</span>
+                <span class="facility-chip">Home Service</span>
+                <span class="facility-chip">Spooring</span>
+              </div>
+              <div class="branch-actions">
+                <a href="https://maps.google.com/?q=Buah+Batu+Bandung" target="_blank" rel="noopener" class="btn btn-outline">Petunjuk Arah</a>
+                <a href="booking.html" class="btn btn-primary">Pilih Cabang Ini</a>
+              </div>
+            </article>
+
+            <article class="branch-card" data-open="08:00" data-close="20:00" data-search="autoservis surabaya rungkut jawa timur surabaya" data-facilities="ac,express,towing">
+              <div class="branch-top">
+                <h3>AutoServis Surabaya</h3>
+                <span class="branch-status status-open">Buka</span>
+              </div>
+              <div class="branch-meta">
+                <div><span aria-hidden="true">📍</span><span>Jl. Rungkut Industri No. 27, Surabaya, Jawa Timur 60293</span></div>
+                <div><span aria-hidden="true">🕒</span><span>Senin – Sabtu, 08.00 – 20.00 WIB</span></div>
+                <div><span aria-hidden="true">📞</span><span>031-8702-9911</span></div>
+              </div>
+              <div class="branch-facilities">
+                <span class="facility-chip">Ruang Tunggu AC</span>
+                <span class="facility-chip">Pit Express</span>
+                <span class="facility-chip">Layanan Towing</span>
+              </div>
+              <div class="branch-actions">
+                <a href="https://maps.google.com/?q=Rungkut+Surabaya" target="_blank" rel="noopener" class="btn btn-outline">Petunjuk Arah</a>
+                <a href="booking.html" class="btn btn-primary">Pilih Cabang Ini</a>
+              </div>
+            </article>
+
+            <article class="branch-card" data-open="09:00" data-close="18:00" data-search="autoservis yogyakarta seturan di yogyakarta sleman" data-facilities="ac,home">
+              <div class="branch-top">
+                <h3>AutoServis Yogyakarta</h3>
+                <span class="branch-status status-open">Buka</span>
+              </div>
+              <div class="branch-meta">
+                <div><span aria-hidden="true">📍</span><span>Jl. Raya Seturan No. 5, Depok, Sleman, DI Yogyakarta 55281</span></div>
+                <div><span aria-hidden="true">🕒</span><span>Senin – Sabtu, 09.00 – 18.00 WIB</span></div>
+                <div><span aria-hidden="true">📞</span><span>0274-885-2200</span></div>
+              </div>
+              <div class="branch-facilities">
+                <span class="facility-chip">Ruang Tunggu AC</span>
+                <span class="facility-chip">Home Service</span>
+              </div>
+              <div class="branch-actions">
+                <a href="https://maps.google.com/?q=Seturan+Yogyakarta" target="_blank" rel="noopener" class="btn btn-outline">Petunjuk Arah</a>
+                <a href="booking.html" class="btn btn-primary">Pilih Cabang Ini</a>
+              </div>
+            </article>
+
+            <article class="branch-card" data-open="08:00" data-close="20:00" data-search="autoservis medan gatot subroto sumatera utara medan" data-facilities="express,towing,spooring">
+              <div class="branch-top">
+                <h3>AutoServis Medan</h3>
+                <span class="branch-status status-open">Buka</span>
+              </div>
+              <div class="branch-meta">
+                <div><span aria-hidden="true">📍</span><span>Jl. Gatot Subroto No. 210, Medan Petisah, Medan, Sumatera Utara 20112</span></div>
+                <div><span aria-hidden="true">🕒</span><span>Senin – Sabtu, 08.00 – 20.00 WIB</span></div>
+                <div><span aria-hidden="true">📞</span><span>061-4552-7788</span></div>
+              </div>
+              <div class="branch-facilities">
+                <span class="facility-chip">Pit Express</span>
+                <span class="facility-chip">Layanan Towing</span>
+                <span class="facility-chip">Spooring</span>
+              </div>
+              <div class="branch-actions">
+                <a href="https://maps.google.com/?q=Gatot+Subroto+Medan" target="_blank" rel="noopener" class="btn btn-outline">Petunjuk Arah</a>
+                <a href="booking.html" class="btn btn-primary">Pilih Cabang Ini</a>
+              </div>
+            </article>
+          </div>
+
+          <p class="filter-count">Menampilkan <strong id="branchCount">6</strong> cabang</p>
+
+          <div class="empty-state" id="branchEmpty" hidden>
+            <h3>Tidak ada cabang ditemukan</h3>
+            <p>Coba kata kunci lain atau kurangi filter fasilitas yang dipilih.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand brand--light">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.7 4.3a5 5 0 0 0-6.9 6.3l-8 8a2.1 2.1 0 0 0 3 3l8-8a5 5 0 0 0 6.3-6.9l-3 3-2.6-.4-.4-2.6z" />
+              </svg>
+            </span>
+            <span class="brand-text">Auto<span>Servis</span></span>
+          </a>
+          <p>Digital Auto Repair &amp; Service Hub — jaringan servis kendaraan dengan booking online, home service, dan estimasi biaya transparan.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="layanan.html">Layanan &amp; Paket</a></li>
+            <li><a href="booking.html">Booking Online</a></li>
+            <li><a href="lokasi.html">Lokasi &amp; Cabang</a></li>
+            <li><a href="kontak.html">Bantuan &amp; Kontak</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li>Servis Berkala</li>
+            <li>Tune Up &amp; Ganti Oli</li>
+            <li>Servis AC Mobil</li>
+            <li>Spooring &amp; Balancing</li>
+            <li>Body Repair &amp; Cat</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <ul class="footer-hours">
+            <li><span>Senin – Jumat</span><span>08.00 – 20.00</span></li>
+            <li><span>Sabtu</span><span>08.00 – 18.00</span></li>
+            <li><span>Minggu</span><span>09.00 – 15.00</span></li>
+          </ul>
+          <a href="tel:+62811000111" class="footer-emergency">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Darurat 24/7 — 0811-000-111
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>&copy; 2025 AutoServis. Seluruh hak cipta dilindungi.</p>
+          <p>Dibangun dengan HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

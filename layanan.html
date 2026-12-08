@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layanan &amp; Paket Servis — AutoServis</title>
+    <meta name="description" content="Daftar lengkap paket servis kendaraan AutoServis: servis rutin, perbaikan mesin, AC & elektrikal, kakikaki & ban, hingga body repair. Harga transparan." />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand" aria-label="AutoServis — Beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.7 4.3a5 5 0 0 0-6.9 6.3l-8 8a2.1 2.1 0 0 0 3 3l8-8a5 5 0 0 0 6.3-6.9l-3 3-2.6-.4-.4-2.6z" />
+            </svg>
+          </span>
+          <span class="brand-text">Auto<span>Servis</span></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+          <a href="index.html" class="nav-link">Beranda</a>
+          <a href="layanan.html" class="nav-link active">Layanan &amp; Paket</a>
+          <a href="booking.html" class="nav-link">Booking Online</a>
+          <a href="lokasi.html" class="nav-link">Lokasi &amp; Cabang</a>
+          <a href="kontak.html" class="nav-link">Bantuan &amp; Kontak</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="kontak.html#darurat" class="btn btn-emergency">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="emergency-text">Layanan Darurat 24/7</span>
+          </a>
+          <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a><span>/</span><span>Layanan &amp; Paket</span></nav>
+          <h1>Layanan &amp; Paket Servis</h1>
+          <p>Pilih kategori layanan untuk melihat rincian pekerjaan, estimasi waktu pengerjaan, dan kisaran harga transparan sebelum Anda memesan.</p>
+        </div>
+      </section>
+
+      <section class="section section--gray" id="estimasi">
+        <div class="container">
+          <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter kategori layanan">
+            <button class="tab active" type="button" data-filter="all" role="tab" aria-selected="true">Semua Layanan</button>
+            <button class="tab" type="button" data-filter="servis-rutin" role="tab" aria-selected="false">Servis Rutin</button>
+            <button class="tab" type="button" data-filter="perbaikan-mesin" role="tab" aria-selected="false">Perbaikan Mesin</button>
+            <button class="tab" type="button" data-filter="ac-elektrikal" role="tab" aria-selected="false">AC &amp; Elektrikal</button>
+            <button class="tab" type="button" data-filter="kakikaki-ban" role="tab" aria-selected="false">Kakikaki &amp; Ban</button>
+            <button class="tab" type="button" data-filter="body-repair" role="tab" aria-selected="false">Body Repair</button>
+          </div>
+
+          <div class="grid-services" id="serviceGrid">
+            <!-- SERVIS RUTIN -->
+            <article class="pkg-card" data-category="servis-rutin">
+              <span class="pkg-tag">Servis Rutin</span>
+              <h3 class="pkg-name">Servis Berkala</h3>
+              <p class="pkg-desc">Perawatan rutin untuk menjaga performa dan umur pakai mesin.</p>
+              <ul class="pkg-list">
+                <li>Ganti oli mesin &amp; filter oli</li>
+                <li>Inspeksi 20 titik kendaraan</li>
+                <li>Pemeriksaan rem &amp; tekanan ban</li>
+                <li>Cek cairan radiator &amp; wiper</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-meta"><span>⏱ 2 jam</span><span>🛠 8 pekerjaan</span></div>
+                <p class="pkg-price">Rp 350.000 – 550.000 <small>Kisaran harga</small></p>
+                <a href="booking.html?paket=servis-berkala" class="btn btn-primary btn-block">Pilih Paket Ini</a>
+              </div>
+            </article>
+
+            <article class="pkg-card" data-category="servis-rutin">
+              <span class="pkg-tag">Servis Rutin</span>
+              <h3 class="pkg-name">Tune Up &amp; Ganti Oli</h3>
+              <p class="pkg-desc">Memulihkan tenaga mesin dan efisiensi bahan bakar kendaraan Anda.</p>
+              <ul class="pkg-list">
+                <li>Ganti oli sintetik premium</li>
+                <li>Bersih throttle body &amp; injektor</li>
+                <li>Ganti busi &amp; filter udara</li>
+                <li>Tune up komputerisasi</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-meta"><span>⏱ 2,5 jam</span><span>🛠 9 pekerjaan</span></div>
+                <p class="pkg-price">Rp 550.000 – 800.000 <small>Kisaran harga</small></p>
+                <a href="booking.html?paket=tune-up" class="btn btn-primary btn-block">Pilih Paket Ini</a>
+              </div>
+            </article>
+
+            <article class="pkg-card" data-category="servis-rutin">
+              <span class="pkg-tag">Servis Rutin</span>
+              <h3 class="pkg-name">Inspeksi Total</h3>
+              <p class="pkg-desc">Pemeriksaan menyeluruh sebelum perjalanan jauh atau pembelian mobil bekas.</p>
+              <ul class="pkg-list">
+                <li>Inspeksi mesin &amp; transmisi</li>
+                <li>Cek kaki-kaki &amp; suspensi</li>
+                <li>Scan diagnostik OBD-II</li>
+                <li>Laporan digital kondisi kendaraan</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-meta"><span>⏱ 1,5 jam</span><span>🛠 60 titik</span></div>
+                <p class="pkg-price">Rp 250.000 – 350.000 <small>Kisaran harga</small></p>
+                <a href="booking.html?paket=inspeksi-total" class="btn btn-primary btn-block">Pilih Paket Ini</a>
+              </div>
+            </article>
+
+            <!-- PERBAIKAN MESIN -->
+            <article class="pkg-card" data-category="perbaikan-mesin">
+              <span class="pkg-tag">Perbaikan Mesin</span>
+              <h3 class="pkg-name">Servis Besar Mesin</h3>
+              <p class="pkg-desc">Penanganan masalah mesin berat dengan diagnosa komputerisasi.</p>
+              <ul class="pkg-list">
+                <li>Bongkar &amp; overhaul komponen mesin</li>
+                <li>Ganti packing &amp; seal mesin</li>
+                <li>Skimming head cylinder</li>
+                <li>Tes kompresi &amp; uji jalan</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-meta"><span>⏱ 8 jam</span><span>🛠 14 pekerjaan</span></div>
+                <p class="pkg-price">Rp 1.500.000 – 2.400.000 <small>Kisaran harga</small></p>
+                <a href="booking.html?paket=servis-besar" class="btn btn-primary btn-block">Pilih Paket Ini</a>
+              </div>
+            </article>
+
+            <article class="pkg-card" data-category="perbaikan-mesin">
+              <span class="pkg-tag">Perbaikan Mesin</span>
+              <h3 class="pkg-name">Ganti Timing Belt</h3>
+              <p class="pkg-desc">Penggantian timing belt sesuai interval pabrikan untuk mencegah kerusakan fatal.</p>
+              <ul class="pkg-list">
+                <li>Ganti timing belt &amp; tensioner</li>
+                <li>Ganti water pump (opsional)</li>
+                <li>Setel ulang timing mesin</li>
+                <li>Uji performa &amp; emisi</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-meta"><span>⏱ 4 jam</span><span>🛠 7 pekerjaan</span></div>
+                <p class="pkg-price">Rp 950.000 – 1.600.000 <small>Kisaran harga</small></p>
+                <a href="booking.html?paket=timing-belt" class="btn btn-primary btn-block">Pilih Paket Ini</a>
+              </div>
+            </article>
+
+            <!-- AC & ELEKTRIKAL -->
+            <article class="pkg-card" data-category="ac-elektrikal">
+              <span class="pkg-tag">AC &amp; Elektrikal</span>
+              <h3 class="pkg-name">Servis AC Mobil</h3>
+              <p class="pkg-desc">Kembalikan dingin maksimal dan udara kabin yang bersih.</p>
+              <ul class="pkg-list">
+                <li>Cuci evaporator &amp; kondensor</li>
+                <li>Isi ulang freon R134a</li>
+                <li>Ganti filter kabin</li>
+                <li>Tes kebocoran sistem AC</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-meta"><span>⏱ 2 jam</span><span>🛠 6 pekerjaan</span></div>
+                <p class="pkg-price">Rp 375.000 – 650.000 <small>Kisaran harga</small></p>
+                <a href="booking.html?paket=servis-ac" class="btn btn-primary btn-block">Pilih Paket Ini</a>
+              </div>
+            </article>
+
+            <article class="pkg-card" data-category="ac-elektrikal">
+              <span class="pkg-tag">AC &amp; Elektrikal</span>
+              <h3 class="pkg-name">Diagnosa Elektrikal</h3>
+              <p class="pkg-desc">Pelacakan gangguan kelistrikan dan sistem elektronik kendaraan.</p>
+              <ul class="pkg-list">
+                <li>Scan kode error OBD-II</li>
+                <li>Pemeriksaan kabel &amp; sekring</li>
+                <li>Tes aki &amp; alternator</li>
+                <li>Perbaikan sensor &amp; aktuator</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-meta"><span>⏱ 1,5 jam</span><span>🛠 5 pekerjaan</span></div>
+                <p class="pkg-price">Rp 200.000 – 350.000 <small>Kisaran harga</small></p>
+                <a href="booking.html?paket=diagnosa-elektrikal" class="btn btn-primary btn-block">Pilih Paket Ini</a>
+              </div>
+            </article>
+
+            <!-- KAKIKAKI & BAN -->
+            <article class="pkg-card" data-category="kakikaki-ban">
+              <span class="pkg-tag">Kakikaki &amp; Ban</span>
+              <h3 class="pkg-name">Spooring &amp; Balancing</h3>
+              <p class="pkg-desc">Setel ulang geometri roda agar kemudi stabil dan ban awet.</p>
+              <ul class="pkg-list">
+                <li>Spooring 3D presisi</li>
+                <li>Balancing keempat roda</li>
+                <li>Pemeriksaan shockbreaker</li>
+                <li>Setel tekanan angin nitrogen</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-meta"><span>⏱ 1 jam</span><span>🛠 4 pekerjaan</span></div>
+                <p class="pkg-price">Rp 200.000 – 300.000 <small>Kisaran harga</small></p>
+                <a href="booking.html?paket=spooring" class="btn btn-primary btn-block">Pilih Paket Ini</a>
+              </div>
+            </article>
+
+            <article class="pkg-card" data-category="kakikaki-ban">
+              <span class="pkg-tag">Kakikaki &amp; Ban</span>
+              <h3 class="pkg-name">Ganti &amp; Rotasi Ban</h3>
+              <p class="pkg-desc">Layanan pemasangan ban baru plus rotasi untuk keausan merata.</p>
+              <ul class="pkg-list">
+                <li>Bongkar &amp; pasang ban</li>
+                <li>Rotasi ban 4 posisi</li>
+                <li>Balancing roda</li>
+                <li>Cek kondisi velg &amp; baut</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-meta"><span>⏱ 45 menit</span><span>🛠 4 pekerjaan</span></div>
+                <p class="pkg-price">Rp 150.000 – 250.000 <small>Kisaran harga</small></p>
+                <a href="booking.html?paket=ganti-ban" class="btn btn-primary btn-block">Pilih Paket Ini</a>
+              </div>
+            </article>
+
+            <!-- BODY REPAIR -->
+            <article class="pkg-card" data-category="body-repair">
+              <span class="pkg-tag">Body Repair</span>
+              <h3 class="pkg-name">Body Repair &amp; Cat</h3>
+              <p class="pkg-desc">Perbaikan bodi penyok dan pengecatan ulang dengan cat oven.</p>
+              <ul class="pkg-list">
+                <li>Perbaikan panel penyok</li>
+                <li>Dempul &amp; epoxy primer</li>
+                <li>Pengecatan oven matching warna</li>
+                <li>Poles akhir &amp; finishing</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-meta"><span>⏱ 2 hari</span><span>🛠 10 pekerjaan</span></div>
+                <p class="pkg-price">Rp 1.800.000 – 3.200.000 <small>Kisaran harga</small></p>
+                <a href="booking.html?paket=body-repair" class="btn btn-primary btn-block">Pilih Paket Ini</a>
+              </div>
+            </article>
+
+            <article class="pkg-card" data-category="body-repair">
+              <span class="pkg-tag">Body Repair</span>
+              <h3 class="pkg-name">Poles &amp; Coating</h3>
+              <p class="pkg-desc">Menjaga kilap cat dan melindungi permukaan dari goresan halus.</p>
+              <ul class="pkg-list">
+                <li>Cuci detailing &amp; clay bar</li>
+                <li>Poles 3 tahap</li>
+                <li>Aplikasi coating keramik</li>
+                <li>Perawatan kaca &amp; lampu</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-meta"><span>⏱ 5 jam</span><span>🛠 6 pekerjaan</span></div>
+                <p class="pkg-price">Rp 650.000 – 1.150.000 <small>Kisaran harga</small></p>
+                <a href="booking.html?paket=poles-coating" class="btn btn-primary btn-block">Pilih Paket Ini</a>
+              </div>
+            </article>
+          </div>
+
+          <p class="filter-count">Menampilkan <strong id="serviceCount">11</strong> paket layanan</p>
+        </div>
+      </section>
+
+      <!-- HOME SERVICE BANNER -->
+      <section class="section section--white">
+        <div class="container">
+          <div class="homeservice">
+            <div class="homeservice-copy">
+              <span class="eyebrow eyebrow--light">Home Service</span>
+              <h2>Mekanik Datang ke Lokasi Anda</h2>
+              <p>Tanpa perlu keluar rumah atau antre di bengkel. Pilih layanan home service saat booking, dan tim kami akan datang dengan peralatan lengkap dalam radius 10 km dari cabang terdekat.</p>
+              <a href="booking.html" class="btn btn-accent btn-lg">Booking Home Service</a>
+            </div>
+            <div class="hs-steps">
+              <div class="hs-step">
+                <span class="hs-num">1</span>
+                <div>
+                  <strong>Booking Online</strong>
+                  <p>Pilih paket, tanggal, dan alamat rumah Anda melalui formulir booking.</p>
+                </div>
+              </div>
+              <div class="hs-step">
+                <span class="hs-num">2</span>
+                <div>
+                  <strong>Konfirmasi &amp; Estimasi</strong>
+                  <p>Tim kami mengonfirmasi jadwal dan mengirim estimasi biaya final via WhatsApp.</p>
+                </div>
+              </div>
+              <div class="hs-step">
+                <span class="hs-num">3</span>
+                <div>
+                  <strong>Mekanik Datang</strong>
+                  <p>Mekanik tersertifikasi datang tepat waktu dengan kendaraan servis bergerak.</p>
+                </div>
+              </div>
+              <div class="hs-step">
+                <span class="hs-num">4</span>
+                <div>
+                  <strong>Pengerjaan &amp; Garansi</strong>
+                  <p>Pengerjaan di tempat, pembayaran digital, dan garansi 30 hari langsung aktif.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand brand--light">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.7 4.3a5 5 0 0 0-6.9 6.3l-8 8a2.1 2.1 0 0 0 3 3l8-8a5 5 0 0 0 6.3-6.9l-3 3-2.6-.4-.4-2.6z" />
+              </svg>
+            </span>
+            <span class="brand-text">Auto<span>Servis</span></span>
+          </a>
+          <p>Digital Auto Repair &amp; Service Hub — jaringan servis kendaraan dengan booking online, home service, dan estimasi biaya transparan.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="layanan.html">Layanan &amp; Paket</a></li>
+            <li><a href="booking.html">Booking Online</a></li>
+            <li><a href="lokasi.html">Lokasi &amp; Cabang</a></li>
+            <li><a href="kontak.html">Bantuan &amp; Kontak</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li>Servis Berkala</li>
+            <li>Tune Up &amp; Ganti Oli</li>
+            <li>Servis AC Mobil</li>
+            <li>Spooring &amp; Balancing</li>
+            <li>Body Repair &amp; Cat</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <ul class="footer-hours">
+            <li><span>Senin – Jumat</span><span>08.00 – 20.00</span></li>
+            <li><span>Sabtu</span><span>08.00 – 18.00</span></li>
+            <li><span>Minggu</span><span>09.00 – 15.00</span></li>
+          </ul>
+          <a href="tel:+62811000111" class="footer-emergency">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Darurat 24/7 — 0811-000-111
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>&copy; 2025 AutoServis. Seluruh hak cipta dilindungi.</p>
+          <p>Dibangun dengan HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

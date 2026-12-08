@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking Servis Online — AutoServis</title>
+    <meta name="description" content="Booking servis kendaraan online dalam 5 langkah mudah. Pilih bengkel mitra atau home service, tentukan jadwal, dan lihat estimasi biaya secara langsung." />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand" aria-label="AutoServis — Beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.7 4.3a5 5 0 0 0-6.9 6.3l-8 8a2.1 2.1 0 0 0 3 3l8-8a5 5 0 0 0 6.3-6.9l-3 3-2.6-.4-.4-2.6z" />
+            </svg>
+          </span>
+          <span class="brand-text">Auto<span>Servis</span></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+          <a href="index.html" class="nav-link">Beranda</a>
+          <a href="layanan.html" class="nav-link">Layanan &amp; Paket</a>
+          <a href="booking.html" class="nav-link active">Booking Online</a>
+          <a href="lokasi.html" class="nav-link">Lokasi &amp; Cabang</a>
+          <a href="kontak.html" class="nav-link">Bantuan &amp; Kontak</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="kontak.html#darurat" class="btn btn-emergency">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="emergency-text">Layanan Darurat 24/7</span>
+          </a>
+          <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a><span>/</span><span>Booking Online</span></nav>
+          <h1>Booking Servis Online</h1>
+          <p>Lengkapi 5 langkah singkat berikut. Estimasi biaya di sisi kanan akan diperbarui otomatis sesuai paket yang Anda pilih.</p>
+        </div>
+      </section>
+
+      <section class="section section--gray">
+        <div class="container booking-layout">
+          <!-- ============ PANEL FORM ============ -->
+          <div class="booking-panel" id="bookingPanel">
+            <div class="stepper" id="stepper">
+              <div class="step active" data-step="1"><span class="step-dot">1</span><span class="step-label">Kendaraan</span></div>
+              <div class="step" data-step="2"><span class="step-dot">2</span><span class="step-label">Layanan</span></div>
+              <div class="step" data-step="3"><span class="step-dot">3</span><span class="step-label">Lokasi</span></div>
+              <div class="step" data-step="4"><span class="step-dot">4</span><span class="step-label">Jadwal</span></div>
+              <div class="step" data-step="5"><span class="step-dot">5</span><span class="step-label">Pemesan</span></div>
+            </div>
+
+            <form class="booking-form" id="bookingForm" novalidate>
+              <!-- LANGKAH 1 -->
+              <div class="form-step active" data-step="1">
+                <h3>Detail Kendaraan</h3>
+                <p class="step-hint">Informasi ini membantu kami menyiapkan sparepart dan alat yang tepat.</p>
+
+                <div class="field-row">
+                  <div class="field">
+                    <label for="merek">Merek Kendaraan</label>
+                    <input type="text" id="merek" name="merek" placeholder="Contoh: Toyota" required />
+                  </div>
+                  <div class="field">
+                    <label for="model">Model</label>
+                    <input type="text" id="model" name="model" placeholder="Contoh: Avanza 1.5 G" required />
+                  </div>
+                </div>
+
+                <div class="field-row">
+                  <div class="field">
+                    <label for="tahun">Tahun Produksi</label>
+                    <input type="number" id="tahun" name="tahun" min="1990" max="2026" placeholder="2019" required />
+                  </div>
+                  <div class="field">
+                    <label for="nopol">Nomor Polisi</label>
+                    <input type="text" id="nopol" name="nopol" placeholder="B 1234 XYZ" required />
+                  </div>
+                </div>
+              </div>
+
+              <!-- LANGKAH 2 -->
+              <div class="form-step" data-step="2">
+                <h3>Pilih Tipe &amp; Paket Layanan</h3>
+                <p class="step-hint">Servis di bengkel mitra atau mekanik datang ke rumah Anda.</p>
+
+                <div class="choice-grid">
+                  <label class="choice">
+                    <input type="radio" name="tipeLayanan" value="bengkel" checked />
+                    <span class="choice-body">
+                      <strong>Servis di Bengkel Mitra</strong>
+                      <small>Datang ke cabang terdekat, fasilitas lengkap</small>
+                    </span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="tipeLayanan" value="home" />
+                    <span class="choice-body">
+                      <strong>Home Service</strong>
+                      <small>Mekanik datang ke lokasi Anda (+Rp 75.000)</small>
+                    </span>
+                  </label>
+                </div>
+
+                <div class="field">
+                  <label for="paket">Jenis Paket Servis</label>
+                  <select id="paket" name="paket" required>
+                    <option value="">— Pilih paket servis —</option>
+                    <optgroup label="Servis Rutin">
+                      <option value="servis-berkala">Servis Berkala</option>
+                      <option value="tune-up">Tune Up &amp; Ganti Oli</option>
+                      <option value="inspeksi-total">Inspeksi Total</option>
+                    </optgroup>
+                    <optgroup label="Perbaikan Mesin">
+                      <option value="servis-besar">Servis Besar Mesin</option>
+                      <option value="timing-belt">Ganti Timing Belt</option>
+                    </optgroup>
+                    <optgroup label="AC &amp; Elektrikal">
+                      <option value="servis-ac">Servis AC Mobil</option>
+                      <option value="diagnosa-elektrikal">Diagnosa Elektrikal</option>
+                    </optgroup>
+                    <optgroup label="Kakikaki &amp; Ban">
+                      <option value="spooring">Spooring &amp; Balancing</option>
+                      <option value="ganti-ban">Ganti &amp; Rotasi Ban</option>
+                    </optgroup>
+                    <optgroup label="Body Repair">
+                      <option value="body-repair">Body Repair &amp; Cat</option>
+                      <option value="poles-coating">Poles &amp; Coating</option>
+                    </optgroup>
+                  </select>
+                </div>
+              </div>
+
+              <!-- LANGKAH 3 -->
+              <div class="form-step" data-step="3">
+                <h3>Lokasi Servis</h3>
+                <p class="step-hint">Tentukan cabang tujuan atau alamat rumah Anda untuk home service.</p>
+
+                <div class="field only-bengkel">
+                  <label for="cabang">Pilih Cabang Bengkel</label>
+                  <select id="cabang" name="cabang">
+                    <option value="">— Pilih cabang —</option>
+                    <option value="Jakarta Selatan">AutoServis Jakarta Selatan — Kebayoran</option>
+                    <option value="Jakarta Pusat">AutoServis Jakarta Pusat — Kemayoran</option>
+                    <option value="Bandung">AutoServis Bandung — Buah Batu</option>
+                    <option value="Surabaya">AutoServis Surabaya — Rungkut</option>
+                    <option value="Yogyakarta">AutoServis Yogyakarta — Seturan</option>
+                    <option value="Medan">AutoServis Medan — Gatot Subroto</option>
+                  </select>
+                </div>
+
+                <div class="field only-home" hidden>
+                  <label for="alamat">Alamat Lengkap Rumah</label>
+                  <textarea id="alamat" name="alamat" placeholder="Nama jalan, nomor rumah, kelurahan, kecamatan, kota, dan patokan lokasi"></textarea>
+                </div>
+
+                <p class="field-note">Layanan home service tersedia untuk area dalam radius 10 km dari cabang terdekat.</p>
+              </div>
+
+              <!-- LANGKAH 4 -->
+              <div class="form-step" data-step="4">
+                <h3>Pilih Jadwal Kedatangan</h3>
+                <p class="step-hint">Slot waktu tersedia setiap hari kerja. Konfirmasi akhir dikirim via WhatsApp.</p>
+
+                <div class="field-row">
+                  <div class="field">
+                    <label for="tanggal">Tanggal</label>
+                    <input type="date" id="tanggal" name="tanggal" required />
+                  </div>
+                  <div class="field">
+                    <label for="jam">Jam Kedatangan</label>
+                    <select id="jam" name="jam" required>
+                      <option value="">— Pilih jam —</option>
+                      <option value="08.00">08.00 WIB</option>
+                      <option value="09.00">09.00 WIB</option>
+                      <option value="10.00">10.00 WIB</option>
+                      <option value="11.00">11.00 WIB</option>
+                      <option value="13.00">13.00 WIB</option>
+                      <option value="14.00">14.00 WIB</option>
+                      <option value="15.00">15.00 WIB</option>
+                      <option value="16.00">16.00 WIB</option>
+                      <option value="17.00">17.00 WIB</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- LANGKAH 5 -->
+              <div class="form-step" data-step="5">
+                <h3>Data Pemesan</h3>
+                <p class="step-hint">Kami akan menghubungi Anda melalui WhatsApp untuk konfirmasi jadwal.</p>
+
+                <div class="field-row">
+                  <div class="field">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" name="nama" placeholder="Nama sesuai identitas" required />
+                  </div>
+                  <div class="field">
+                    <label for="wa">Nomor WhatsApp</label>
+                    <input type="tel" id="wa" name="wa" placeholder="08xxxxxxxxxx" required />
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="catatan">Catatan Keluhan (opsional)</label>
+                  <textarea id="catatan" name="catatan" placeholder="Contoh: mesin bergetar saat idle, AC kurang dingin, ada bunyi di kaki-kaki depan."></textarea>
+                </div>
+              </div>
+
+              <!-- NAVIGASI FORM -->
+              <div class="form-nav">
+                <button type="button" class="btn btn-outline" id="prevBtn">Kembali</button>
+                <button type="button" class="btn btn-primary" id="nextBtn">Lanjut</button>
+                <button type="submit" class="btn btn-accent" id="submitBtn" hidden>Konfirmasi Booking</button>
+              </div>
+            </form>
+
+            <!-- SUKSES -->
+            <div class="booking-success" id="bookingSuccess" hidden>
+              <div class="success-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m5 13 4 4L19 7" />
+                </svg>
+              </div>
+              <h3>Booking Berhasil Dibuat!</h3>
+              <p class="success-text">Terima kasih, <strong id="successName">Pelanggan</strong>. Tim kami akan menghubungi Anda melalui WhatsApp untuk konfirmasi jadwal.</p>
+              <div class="booking-code" id="successCode">AS-00000</div>
+              <p class="success-detail" id="successDetail"></p>
+              <a href="index.html" class="btn btn-primary">Kembali ke Beranda</a>
+            </div>
+          </div>
+
+          <!-- ============ RINGKASAN ============ -->
+          <aside class="summary-card" aria-label="Ringkasan booking">
+            <h3>Ringkasan Booking</h3>
+
+            <div class="summary-row"><span>Paket Servis</span><strong id="sumPaket">Belum dipilih</strong></div>
+            <div class="summary-row"><span>Tipe Layanan</span><strong id="sumTipe">Servis di Bengkel</strong></div>
+            <div class="summary-row"><span>Jadwal</span><strong id="sumJadwal">—</strong></div>
+            <div class="summary-row"><span>Lokasi</span><strong id="sumLokasi">—</strong></div>
+            <div class="summary-row"><span>Biaya Paket</span><strong id="sumBiayaPaket">Rp 0</strong></div>
+            <div class="summary-row"><span>Biaya Home Service</span><strong id="sumHome">Gratis</strong></div>
+
+            <div class="summary-total">
+              <span>Estimasi Total</span>
+              <strong id="sumTotal">Rp 0</strong>
+            </div>
+
+            <p class="summary-note">Estimasi belum termasuk penggantian sparepart tambahan di luar paket. Biaya final dikonfirmasi sebelum pengerjaan dimulai.</p>
+
+            <ul class="summary-trust">
+              <li>Garansi pengerjaan 30 hari</li>
+              <li>Pembayaran digital &amp; aman</li>
+              <li>Mekanik tersertifikasi</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand brand--light">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.7 4.3a5 5 0 0 0-6.9 6.3l-8 8a2.1 2.1 0 0 0 3 3l8-8a5 5 0 0 0 6.3-6.9l-3 3-2.6-.4-.4-2.6z" />
+              </svg>
+            </span>
+            <span class="brand-text">Auto<span>Servis</span></span>
+          </a>
+          <p>Digital Auto Repair &amp; Service Hub — jaringan servis kendaraan dengan booking online, home service, dan estimasi biaya transparan.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="layanan.html">Layanan &amp; Paket</a></li>
+            <li><a href="booking.html">Booking Online</a></li>
+            <li><a href="lokasi.html">Lokasi &amp; Cabang</a></li>
+            <li><a href="kontak.html">Bantuan &amp; Kontak</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li>Servis Berkala</li>
+            <li>Tune Up &amp; Ganti Oli</li>
+            <li>Servis AC Mobil</li>
+            <li>Spooring &amp; Balancing</li>
+            <li>Body Repair &amp; Cat</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <ul class="footer-hours">
+            <li><span>Senin – Jumat</span><span>08.00 – 20.00</span></li>
+            <li><span>Sabtu</span><span>08.00 – 18.00</span></li>
+            <li><span>Minggu</span><span>09.00 – 15.00</span></li>
+          </ul>
+          <a href="tel:+62811000111" class="footer-emergency">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Darurat 24/7 — 0811-000-111
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>&copy; 2025 AutoServis. Seluruh hak cipta dilindungi.</p>
+          <p>Dibangun dengan HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

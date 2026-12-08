@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bantuan &amp; Kontak — AutoServis</title>
+    <meta name="description" content="Layanan darurat 24 jam, formulir konsultasi, dan pertanyaan umum seputar garansi servis, pembayaran, dan pembatalan booking AutoServis." />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand" aria-label="AutoServis — Beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.7 4.3a5 5 0 0 0-6.9 6.3l-8 8a2.1 2.1 0 0 0 3 3l8-8a5 5 0 0 0 6.3-6.9l-3 3-2.6-.4-.4-2.6z" />
+            </svg>
+          </span>
+          <span class="brand-text">Auto<span>Servis</span></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+          <a href="index.html" class="nav-link">Beranda</a>
+          <a href="layanan.html" class="nav-link">Layanan &amp; Paket</a>
+          <a href="booking.html" class="nav-link">Booking Online</a>
+          <a href="lokasi.html" class="nav-link">Lokasi &amp; Cabang</a>
+          <a href="kontak.html" class="nav-link active">Bantuan &amp; Kontak</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="kontak.html#darurat" class="btn btn-emergency">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="emergency-text">Layanan Darurat 24/7</span>
+          </a>
+          <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a><span>/</span><span>Bantuan &amp; Kontak</span></nav>
+          <h1>Bantuan &amp; Kontak</h1>
+          <p>Kendaraan mogok di jalan? Butuh konsultasi sebelum servis? Tim AutoServis siap membantu Anda 24 jam sehari.</p>
+        </div>
+      </section>
+
+      <!-- DARURAT 24 JAM -->
+      <section class="section section--tight" id="darurat">
+        <div class="container">
+          <div class="emergency-card">
+            <div>
+              <span class="eyebrow eyebrow--light">Bantuan Darurat 24 Jam</span>
+              <h2>Mogok di Jalan? Kami Datang.</h2>
+              <p>Tim towing dan mekanik darurat AutoServis beroperasi 24/7 untuk seluruh area layanan. Hubungi kami dan tim akan tiba dalam 30–60 menit.</p>
+            </div>
+            <div class="emergency-actions">
+              <a href="tel:+62811000111" class="btn btn-light btn-lg">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"
+                  />
+                </svg>
+                Telepon Darurat
+              </a>
+              <a href="https://wa.me/62811000111" target="_blank" rel="noopener" class="btn btn-dark btn-lg">WhatsApp Towing</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORM KONTAK -->
+      <section class="section section--gray">
+        <div class="container contact-layout">
+          <div class="contact-panel">
+            <span class="eyebrow">Konsultasi</span>
+            <h2>Kirim Pertanyaan Anda</h2>
+            <p class="section-sub">Tim customer care kami akan merespons dalam 1×24 jam kerja. Untuk urusan darurat, silakan gunakan nomor darurat di atas.</p>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="field-row">
+                <div class="field">
+                  <label for="cNama">Nama Lengkap</label>
+                  <input type="text" id="cNama" name="nama" placeholder="Nama Anda" required />
+                </div>
+                <div class="field">
+                  <label for="cEmail">Alamat Email</label>
+                  <input type="email" id="cEmail" name="email" placeholder="nama@email.com" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="cSubjek">Subjek</label>
+                <input type="text" id="cSubjek" name="subjek" placeholder="Contoh: Pertanyaan garansi servis" required />
+              </div>
+
+              <div class="field">
+                <label for="cPesan">Pesan / Pertanyaan</label>
+                <textarea id="cPesan" name="pesan" rows="6" placeholder="Tuliskan pertanyaan atau keluhan Anda secara detail…" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">Kirim Pesan</button>
+              <p class="form-feedback" id="contactFeedback" hidden>Terima kasih! Pesan Anda telah kami terima dan akan segera ditindaklanjuti.</p>
+            </form>
+          </div>
+
+          <aside class="contact-info">
+            <h3>Informasi Kontak</h3>
+
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true">☎</span>
+              <div>
+                <strong>Call Center</strong>
+                <p>021-5000-8888<br />Senin – Minggu, 07.00 – 22.00 WIB</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true">✉</span>
+              <div>
+                <strong>Email</strong>
+                <p>halo@autoservis.id<br />cs@autoservis.id</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true">📍</span>
+              <div>
+                <strong>Kantor Pusat</strong>
+                <p>Gedung AutoServis Tower Lt. 8<br />Jl. Kebayoran Lama Raya No. 88<br />Jakarta Selatan 12220</p>
+              </div>
+            </div>
+
+            <div class="info-item info-item--accent">
+              <span class="info-icon" aria-hidden="true">🚨</span>
+              <div>
+                <strong>Darurat 24/7</strong>
+                <p>0811-000-111<br />Bebas pulsa, aktif setiap saat</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section section--white">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">FAQ</span>
+            <h2>Pertanyaan yang Sering Diajukan</h2>
+            <p>Belum menemukan jawaban? Hubungi kami melalui formulir di atas.</p>
+          </div>
+
+          <div class="faq-list" id="faqList">
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Bagaimana cara klaim garansi servis?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Semua pengerjaan di AutoServis bergaransi 30 hari atau 1.000 km (mana yang lebih dulu tercapai). Untuk klaim, cukup hubungi customer care dengan menyertakan nomor booking dan foto kondisi kendaraan. Kami akan menjadwalkan
+                  pemeriksaan ulang gratis di cabang tempat Anda servis.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Metode pembayaran apa saja yang tersedia?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Kami menerima pembayaran tunai, kartu debit, kartu kredit, transfer bank, QRIS, serta dompet digital (GoPay, OVO, DANA, ShopeePay). Untuk pekerjaan bernilai di atas Rp 1.000.000 tersedia opsi cicilan 0% hingga 6 bulan
+                  melalui kartu kredit bank mitra.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Bagaimana cara membatalkan atau mengubah jadwal booking?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Pembatalan dan perubahan jadwal gratis dilakukan paling lambat 4 jam sebelum waktu kedatangan. Anda bisa mengubungi kami via WhatsApp atau email dengan menyertakan kode booking. Pembatalan di bawah 4 jam akan dikenakan
+                  biaya administrasi sebesar Rp 25.000.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Apakah home service mencakup seluruh wilayah?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Layanan home service saat ini tersedia untuk area dalam radius 10 km dari cabang AutoServis terdekat. Untuk jarak 10–20 km dikenakan biaya tambahan kunjungan sebesar Rp 50.000. Anda dapat mengecek ketersediaan wilayah pada
+                  halaman Lokasi &amp; Cabang.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Berapa lama estimasi biaya yang tertera bersifat final?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Estimasi pada halaman booking mencakup biaya jasa dan komponen standar paket. Jika saat pemeriksaan ditemukan kerusakan tambahan, mekanik akan mengirimkan estimasi revisi melalui WhatsApp untuk Anda setujui terlebih
+                  dahulu. Tidak ada pengerjaan tambahan tanpa persetujuan Anda.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand brand--light">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.7 4.3a5 5 0 0 0-6.9 6.3l-8 8a2.1 2.1 0 0 0 3 3l8-8a5 5 0 0 0 6.3-6.9l-3 3-2.6-.4-.4-2.6z" />
+              </svg>
+            </span>
+            <span class="brand-text">Auto<span>Servis</span></span>
+          </a>
+          <p>Digital Auto Repair &amp; Service Hub — jaringan servis kendaraan dengan booking online, home service, dan estimasi biaya transparan.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="layanan.html">Layanan &amp; Paket</a></li>
+            <li><a href="booking.html">Booking Online</a></li>
+            <li><a href="lokasi.html">Lokasi &amp; Cabang</a></li>
+            <li><a href="kontak.html">Bantuan &amp; Kontak</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li>Servis Berkala</li>
+            <li>Tune Up &amp; Ganti Oli</li>
+            <li>Servis AC Mobil</li>
+            <li>Spooring &amp; Balancing</li>
+            <li>Body Repair &amp; Cat</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <ul class="footer-hours">
+            <li><span>Senin – Jumat</span><span>08.00 – 20.00</span></li>
+            <li><span>Sabtu</span><span>08.00 – 18.00</span></li>
+            <li><span>Minggu</span><span>09.00 – 15.00</span></li>
+          </ul>
+          <a href="tel:+62811000111" class="footer-emergency">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Darurat 24/7 — 0811-000-111
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>&copy; 2025 AutoServis. Seluruh hak cipta dilindungi.</p>
+          <p>Dibangun dengan HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
